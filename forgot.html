@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Forgot Password</title>
+    <style>
+        .container.forgot-mode {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 480px;
+        }
+
+        .forgot-form-box {
+            width: 100%;
+            padding: 40px;
+        }
+
+        .back-link {
+            margin-top: 20px;
+            font-size: 13px;
+            text-decoration: none;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container forgot-mode">
+        <div class="forgot-form-box">
+            <form id="forgotForm">
+                <h1>Reset Password</h1>
+                <p style="font-size: 14px; color: #555; margin: 15px 0; text-align: center;">
+                    Enter your email to receive a password reset link.
+                </p>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Send Reset Link</button>
+                <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Login</a>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
